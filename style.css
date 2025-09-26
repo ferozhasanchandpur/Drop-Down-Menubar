@@ -1,0 +1,54 @@
+*{
+   margin: 0;
+   padding: 0;
+}
+body{
+    background-color: deepskyblue;
+}
+.container ul{
+     list-style-type: none;
+     margin-left: 50px;
+}
+.container ul li{
+    float: left;
+    background-color:lightgrey;
+    width: 150px;
+    height: 50px;
+    border: 2px solid #fff;
+    line-height: 50px;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 15px;
+    position: relative;
+    margin: block 10px;
+    margin-inline:2px;
+    box-shadow: 4px 7px 9px;
+     text-shadow: 1px 1px 1px; 
+}
+.container ul li:hover{
+    background: blueviolet;
+    color:rgb(48, 45, 107);
+}
+.container ul li a{
+    text-decoration: none;
+    color:rgb(25,24,48);
+    padding: 5px;
+    border-radius: 2px;
+}
+.container ul li a:hover{
+    background:#ccc;
+    color: rgb(243, 238, 238);
+    border-radius: 5px;
+}
+.container ul ul{
+    display: none;
+    margin-bottom: 2px;
+}
+.container ul li:hover>ul{
+       display: block;
+       margin-bottom: 10px;
+}
+
+.container ul ul ul{
+    margin-left: 130px;
+}
